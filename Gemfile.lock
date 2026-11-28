@@ -71,7 +71,7 @@ DEPENDENCIES
   rubocop-performance
 
 RUBY VERSION
-  ruby 4.0.5
+  ruby 4.0.10
 
 BUNDLED WITH
-  4.0.4
+  4.1.1
